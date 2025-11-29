@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1764414705.97718 "c:/Users/potiv/Desktop/Resume/v4.tex" "v4.pdf" "v4" 1764414706.94386 0
+["pdflatex"] 1764415899.69013 "c:/Users/potiv/Desktop/Resume/v4.tex" "v4.pdf" "v4" 1764415900.59939 0
   "C:/Users/potiv/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1745070637.2953 420752 152577a416ea5e7f3c5d4fc7e2dd873a ""
   "C:/Users/potiv/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1725621760.24667 24265332 eda0d91f8a764a99f3f2826d3e8cfbc1 ""
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 1194fb36dfcb11d9ae9802f2b00b60a3 ""
@@ -98,9 +98,9 @@
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/tex/latex/tools/tabularx.sty" 1718356376 7243 e5dac1240636811edb77568b81818372 ""
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1700127522 55487 80a65caedd3722f4c20a14a69e785d8f ""
-  "c:/Users/potiv/Desktop/Resume/v4.tex" 1764414705.26446 10410 d5de618a645b40643dc519e382d0702d ""
-  "v4.aux" 1764414706.75368 1069 bfaa2e805ef9c39722334a037bdf36fe "pdflatex"
-  "v4.out" 1764414706.75482 864 8d76a945dd68e87246271c0b49eefff4 "pdflatex"
+  "c:/Users/potiv/Desktop/Resume/v4.tex" 1764415898.94499 10400 d9b8a48f6e24c99cc7ae86480d2bdcf2 ""
+  "v4.aux" 1764415900.4308 1069 bfaa2e805ef9c39722334a037bdf36fe "pdflatex"
+  "v4.out" 1764415900.43178 864 8d76a945dd68e87246271c0b49eefff4 "pdflatex"
   (generated)
   "v4.aux"
   "v4.log"
