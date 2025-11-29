@@ -1,0 +1,199 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage[colorlinks=true,linkcolor=magenta,urlcolor=magenta,citecolor=magenta]{hyperref}
+\usepackage{charter}
+\usepackage{xcolor}
+\definecolor{pinkcolor}{RGB}{219,39,119}
+\definecolor{darkgray}{RGB}{64,64,64}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{
+  \vspace{-10pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{pinkcolor}\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.99\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={},itemsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape \textcolor{darkgray}{Vaishnavi Poti}} \\ \vspace{6pt}
+    \small
+    \href{https://github.com/skycypherxo}{\textcolor{pinkcolor}{\faGithub}\ \textcolor{darkgray}{github.com/skycypherxo}} $|$
+    \href{https://www.linkedin.com/in/vaishnavi-v-p/}{\textcolor{pinkcolor}{\faLinkedin}\ \textcolor{darkgray}{linkedin.com/in/vaishnavi-v-p}} \\
+    \href{https://www.kaggle.com/yepvaishz}{\textcolor{pinkcolor}{\faKaggle}\ \textcolor{darkgray}{kaggle.com/yepvaishz}} $|$
+    \href{mailto:potivaishnavi21@gmail.com}{\textcolor{pinkcolor}{\faEnvelope}\ \textcolor{darkgray}{potivaishnavi21@gmail.com}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+    {University of Mumbai -- Thadomal Shahani Engineering College}{Mumbai, India}
+    {Bachelor of Engineering in Artificial Intelligence and Data Science; \textbf{GPA: 8.82/10}}{Expected June 2026}
+    \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Computer Networks, Operating Systems, DBMS, AI, ML, Deep Learning, NLP, Big Data Analytics, Cybersecurity}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Research Publications}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {\textbf{Optimizing Dynamic Pricing Strategies with Advanced Reinforcement Learning}}{2025}
+    {A Dueling DQN Approach with Multi-factor Market Simulation}{}
+    \resumeItemListStart
+        \resumeItem{\textbf{Authors:} \textbf{Poti, V.}, Sambari, K., Sampat, N., Satpute, P., Prof. Shaikh, S.}
+        \resumeItem{\textbf{Status:} Accepted at 2nd International Conference on Multimodal Agentic AI (ICMAAI-25)}
+        \resumeItem{\textbf{Publication:} To be published in Indian Journal of Technical Education by Indian Society for Technical Education (Jan 2026 issue)}
+    \resumeItemListEnd
+
+\resumeSubheading
+    {\textbf{Forecasting the Species of Major Contagious Viruses}}{2025}
+    {Through Deep Learning and Data Wrangling Methodology}{}
+    \resumeItemListStart
+        \resumeItem{\textbf{Authors:} \textbf{Poti, V.}, Srivastava, A., Tater, D., Dr. Rao, M.}
+        \resumeItem{\textbf{Status:} Under Review at Scientific Reports (Springer Nature)}
+        \resumeItem{\textbf{Preprint:} DOI: 10.21203/rs.3.rs-6486257/v1}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {Government of Maharashtra \href{https://drive.google.com/file/d/1qbBfanYD9CQLAFl07efEwsPnJ0FCqHbV/view?usp=drive_link}{\textcolor{pinkcolor}{\small [Certificate]}}}{Nov 2024 -- May 2025}
+    {Web Team Lead and Fullstack Developer}{Mumbai, India}
+    \resumeItemListStart
+        \resumeItem{Lead an 8-member development team in building the Maha CSR Summit 2025 platform featuring automated slot booking, payment integration, and event management capabilities}
+        \resumeItem{Designed and deployed scalable cloud infrastructure using AWS Amplify, DynamoDB, and Route 53 to ensure high-traffic stability and 99.9\% uptime}
+    \resumeItemListEnd
+
+\resumeSubheading
+    {DHL (Dalsey, Hillblom and Lynn) \href{https://drive.google.com/file/d/1dtPS6S_dDL82myHAHvV0trkt0f50VSxs/view?usp=drive_link}{\textcolor{pinkcolor}{\small [Certificate]}}}{Jun 2024 -- Jul 2024}
+    {Data Analytics Intern}{Mumbai, India}
+    \resumeItemListStart
+        \resumeItem{Developed comprehensive Power BI dashboards tracking delivery efficiency, route optimization metrics, and operational KPIs across multiple regions}
+        \resumeItem{Automated recurring reporting pipelines using Power Automate, reducing manual reporting time by 40\% and improving data accuracy}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+  {\textbf{Multi-Agent System for Adaptive Production Scheduling} $|$ \emph{LangChain, LangGraph, CrewAI, Python}}{}
+  \resumeItemListStart
+    \resumeItem{Designed a multi-agent system with custom routing logic to handle machine downtime, dynamic job reprioritization, and real-time production delays}
+    \resumeItem{Benchmarked system throughput and rescheduling latency across vanilla Python, LangChain, and CrewAI implementations, achieving 25\% faster response times}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{Custom University-Specific Small Language Model (SLM)} $|$ \emph{Python, NumPy, PyTorch}}{}
+  \resumeItemListStart
+    \resumeItem{Implemented a transformer architecture from scratch including custom tokenizer, multi-head attention mechanism, and backpropagation}
+    \resumeItem{Trained on curated university-specific datasets to reduce hallucination rates compared to retrieval-only baseline models}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{Real-Time Video Artifact Detection and Quality Scoring (AQS)} $|$ \emph{PyTorch, EfficientNet, OpenCV}}{}
+  \resumeItemListStart
+    \resumeItem{Built a no-reference video quality assessment system capable of detecting 10 distinct artifact types using spatial feature extraction combined with temporal attention mechanisms}
+    \resumeItem{Achieved 30 FPS inference speed with 85\% precision and sub-0.1 RMSE on quality scoring metrics while maintaining codec-independent performance}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EXTRACURRICULARS-----------
+\section{Leadership \& Achievements}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {AceRyx}{Oct 2025 -- Present}
+    {Founder and Lead Developer}{Remote}
+    \resumeItemListStart
+        \resumeItem{Founded a services platform delivering custom web applications, intelligent chatbots, and AI-driven solutions to clients across multiple industries}
+    \resumeItemListEnd
+
+\resumeSubheading
+    {NeedForCode 3.0 Hackathon -- \textbf{Winner} \href{https://drive.google.com/file/d/1QR37vOQbHarbMVUUH1puT4XijyL6CXyl/view?usp=drive_link}{\textcolor{pinkcolor}{\small [Certificate]}}}{Aug 2024}
+    {National Level Hackathon}{Mumbai, India}
+    \resumeItemListStart
+        \resumeItem{Developed \textit{DigiDaani}, a MERN stack platform for optimized ration distribution featuring real-time inventory management and MediaPipe-based biometric ID verification}
+    \resumeItemListEnd
+
+\resumeSubheading
+    {Codeissance -- \textbf{First Runner-Up} \href{https://drive.google.com/file/d/1RGGVdqPzF1qS2lTrbA7_dj5S3q346h4I/view?usp=drive_link}{\textcolor{pinkcolor}{\small [Certificate]}}}{Sept 2024}
+    {National Hackathon}{Mumbai, India}
+    \resumeItemListStart
+        \resumeItem{Built \textit{Place-U}, an AI-powered interview preparation platform with ML-driven feedback analysis, conversational chatbot flows, and automated resume scoring}
+    \resumeItemListEnd
+
+\resumeSubheading
+    {AI Challenge -- \textbf{Second Place} \href{https://drive.google.com/file/d/1w0XUHqwf17X3AeM54GCIYUw1k6YuKAd6/view?usp=drive_link}{\textcolor{pinkcolor}{\small [Certificate]}}}{Sept 2024}
+    {National Level Hackathon}{Mumbai, India}
+    \resumeItemListStart
+        \resumeItem{Created analytical dashboards and cybersecurity risk assessment reports highlighting AI-driven anomaly detection capabilities}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------ADDITIONAL ACTIVITIES-----------
+\section{Community Engagement}
+\resumeSubHeadingListStart
+\resumeItem{Mentored Grade 12 students in developing an IoT-based soil monitoring system for regional science exhibition}
+\resumeItem{Developed and maintained automation bots for Discord and Reddit communities serving over 23 million combined users}
+\resumeItem{Volunteered with InAmigos Foundation \href{https://drive.google.com/file/d/1Kmgj9lRByNkx7EB3o7pfIt0a6cJ9eTru/view?usp=drive_link}{\textcolor{pinkcolor}{\small [Certificate]}} supporting education access and local outreach programs benefiting 50+ students}
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+\resumeItem{\textbf{Languages:} Python, JavaScript, C, SQL, HTML/CSS}
+\resumeItem{\textbf{Frameworks \& Libraries:} React, Next.js, Flask, Node.js, Express, TailwindCSS}
+\resumeItem{\textbf{ML/AI:} PyTorch, TensorFlow, Scikit-Learn, Hugging Face Transformers, LangChain, LangGraph, OpenCV}
+\resumeItem{\textbf{Developer Tools:} Git, GitHub, AWS (Amplify, DynamoDB, Lambda, S3), Firebase, Docker, Power BI}
+\resumeItem{\textbf{Databases:} MySQL, MongoDB, PostgreSQL, Pinecone, DynamoDB}
+\resumeSubHeadingListEnd
+
+\end{document}
