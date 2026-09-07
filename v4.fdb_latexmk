@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1781290333.85235 "c:/Users/potiv/Desktop/Resume/v4.tex" "v4.pdf" "v4" 1781290335.41202 0
-  "C:/Users/potiv/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1745070637.2953 420752 152577a416ea5e7f3c5d4fc7e2dd873a ""
+["pdflatex"] 1788818983.85413 "c:/Users/potiv/Desktop/Resume/v4.tex" "v4.pdf" "v4" 1788818984.77864 0
+  "C:/Users/potiv/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1788114101.39945 434421 b5a916f2bb1da2221d2394d2566187fd ""
   "C:/Users/potiv/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1725621760.24667 24265332 eda0d91f8a764a99f3f2826d3e8cfbc1 ""
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 1194fb36dfcb11d9ae9802f2b00b60a3 ""
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1651500229 2920 d63721872b8c77041b88e51b8f7c291d ""
@@ -98,9 +98,9 @@
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/tex/latex/tools/tabularx.sty" 1718356376 7243 e5dac1240636811edb77568b81818372 ""
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/potiv/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1700127522 55487 80a65caedd3722f4c20a14a69e785d8f ""
-  "c:/Users/potiv/Desktop/Resume/v4.tex" 1781290332.71042 10579 afa0be4c41bee52c2a1bccf98f63212f ""
-  "v4.aux" 1781290335.11544 1069 bfaa2e805ef9c39722334a037bdf36fe "pdflatex"
-  "v4.out" 1781290335.11544 864 8d76a945dd68e87246271c0b49eefff4 "pdflatex"
+  "c:/Users/potiv/Desktop/Resume/v4.tex" 1788818983.1748 10734 751c47ce3fa88fe1983a3c8e6c067f82 ""
+  "v4.aux" 1788818984.60612 1069 bfaa2e805ef9c39722334a037bdf36fe "pdflatex"
+  "v4.out" 1788818984.60612 864 8d76a945dd68e87246271c0b49eefff4 "pdflatex"
   (generated)
   "v4.aux"
   "v4.log"
