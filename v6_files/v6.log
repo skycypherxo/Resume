@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.9.6)  11 SEP 2026 15:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.9.6)  19 NOV 2026 18:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**c:/Users/potiv/Desktop/Resume/v6.tex
-(c:/Users/potiv/Desktop/Resume/v6.tex
+**c:/Users/potiv/Desktop/snapshot_9/Resume/v6.tex
+(c:/Users/potiv/Desktop/snapshot_9/Resume/v6.tex
 LaTeX2e <2024-06-01> patch level 2
 L3 programming layer <2024-08-16>
 (C:\Users\potiv\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -317,16 +317,16 @@ Package rerunfilecheck Info: File `v6.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  13638 strings out of 473899
- 237568 string characters out of 5726501
- 1963960 words of memory out of 5000000
+ 237667 string characters out of 5726501
+ 1964960 words of memory out of 5000000
  36353 multiletter control sequences out of 15000+600000
  582232 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,7n,79p,395b,450s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,7n,79p,406b,450s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb><C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/bitstrea/charter/bchb8a.pfb><C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/bitstrea/charter/bchbi8a.pfb><C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/bitstrea/charter/bchr8a.pfb><C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/bitstrea/charter/bchri8a.pfb><C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/potiv/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb>
-Output written on v6.pdf (1 page, 111173 bytes).
+Output written on v6.pdf (1 page, 111922 bytes).
 PDF statistics:
- 98 PDF objects out of 1000 (max. 8388607)
+ 99 PDF objects out of 1000 (max. 8388607)
  9 named destinations out of 1000 (max. 500000)
  57 words of extra memory for PDF output out of 10000 (max. 10000000)
 

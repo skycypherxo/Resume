@@ -72,9 +72,9 @@
 \resumeSubHeadingListStart
 \resumeSubheading
 {Texas A\&M University}{College Station, TX, USA}
-{Master of Science in Artificial Intelligence}{Expected May 2028}
+{Master of Science in Artificial Intelligence \textbf{GPA: 3.7/4}}{Expected May 2028}
     \resumeItemListStart
-        \resumeItem{\textbf{Relevant Coursework:} Special Topics in Advanced NLP, Artificial Intelligence, Machine Learning}
+        \resumeItem{\textbf{Relevant Coursework:} Special Topics in Advanced NLP, Deep Learning, Machine Learning}
     \resumeItemListEnd
 \resumeSubheading
     {University of Mumbai -- Thadomal Shahani Engineering College}{Mumbai, India}
@@ -131,24 +131,29 @@
 %-----------PROJECTS-----------
 \section{Projects}
 \resumeSubHeadingListStart
-\resumeProjectHeading
-  {\textbf{Multi-Agent System for Adaptive Production Scheduling} $|$ \emph{LangChain, LangGraph, CrewAI, Python}}{}
-  \resumeItemListStart
-\resumeItem{Designed a multi-agent production scheduling system with specialized agents for job generation, scheduling, monitoring, production-line coordination and maintenance; implemented dynamic scheduling and real-time rescheduling using generative AI and RAG}
-  \resumeItemListEnd
 
 \resumeProjectHeading
-    {\textbf{Small Language Model} $|$ \emph{Python, PyTorch}}{}
-\resumeItemListStart
-    \resumeItem{Implemented a GPT-style language model from scratch, including tokenization, embeddings, multi-head self-attention, and autoregressive training; trained and evaluated the model on university-specific text}
-\resumeItemListEnd
+  {\textbf{Source Bias in Neural Information Retrieval} $|$ \emph{Python, PyTorch, Hugging Face}}{}
+  \resumeItemListStart
+    \resumeItem{Developed an evaluation pipeline to benchmark 3 Qwen3 embedding models (0.6B--8B parameters) across 5,143 matched human and AI-generated passage pairs spanning 5 datasets}
+    \resumeItem{Identified a 32.8 percentage point gap in AI-generated content preference between Qwen3-Embedding-0.6B and BM25, investigating its impact on retrieval-augmented generation (RAG)}
+  \resumeItemListEnd
+
 
 \resumeProjectHeading
-  {\textbf{Real-Time Video Artifact Detection and Quality Scoring (AQS)} $|$ \emph{PyTorch, EfficientNet, OpenCV}}{}
+  {\textbf{Multimodal Contrastive Learning} $|$ \emph{PyTorch, CLIP, ResNet-50, DistilBERT}}{}
   \resumeItemListStart
-    \resumeItem{Built a no-reference video quality assessment system capable of detecting 10 distinct artifact types using spatial feature extraction combined with temporal attention mechanisms}
-    \resumeItem{Achieved 30 FPS inference speed with 85\% precision and sub-0.1 RMSE on quality scoring metrics while maintaining codec-independent performance}
+    \resumeItem{Trained vision-language models on 100K image-text pairs using iSogCLR and hybrid AdamW-Adafactor optimization, increasing aggregate validation scores from 14.82\% to 19.00\% over CLIP}
+    \resumeItem{Improved ImageNet zero-shot accuracy from 21.96\% to 29.26\% and MS COCO image-to-text Recall@1 from 13.32\% to 16.36\%}
   \resumeItemListEnd
+  
+\resumeProjectHeading
+  {\textbf{Agentic AI for Production Scheduling} $|$ \emph{Python, LangGraph, LangChain, CrewAI}}{}
+  \resumeItemListStart
+  \resumeItem{Developed a multi-agent AI system orchestrating 5 manufacturing functions using LangGraph and CrewAI for automated production scheduling and resource coordination}
+\resumeItem{Integrated retrieval-augmented generation (RAG) to support real-time rescheduling and maintenance planning}
+  \resumeItemListEnd
+
 \resumeSubHeadingListEnd
 %-----------LEADERSHIP & ACHIEVEMENTS-----------
 \section{Leadership \& Achievements}
@@ -178,7 +183,7 @@
 %-----------COMMUNITY ENGAGEMENT-----------
 \section{Community Engagement}
 \resumeSubHeadingListStart
-\resumeItem{- Mentored Grade 12 students in developing an IoT-based soil monitoring system for a regional science exhibition}
+\resumeItem{- Served as a mentor and judge at \textbf{HowdyHack} \href{https://drive.google.com/file/d/15t7s3g9MYVU-aK6izg-KOnawcDHqbYJP/view?usp=sharing}{\textcolor{pinkcolor}{\small [Certificate]}}, at Texas A\&M University, providing technical guidance and evaluating project submissions for 140+ hackathon participants.}
 \resumeItem{- Developed and maintained automation bots for Discord and Reddit communities serving 23M+ combined users}
 \resumeItem{- Volunteered with InAmigos Foundation \href{https://drive.google.com/file/d/1Kmgj9lRByNkx7EB3o7pfIt0a6cJ9eTru/view?usp=drive_link}{\textcolor{pinkcolor}{\small [Certificate]}} supporting education access and outreach benefiting 50+ students}
 \resumeSubHeadingListEnd
