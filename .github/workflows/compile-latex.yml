@@ -1,18 +1,23 @@
 name: Compile LaTeX Resume
 
 on:
+  workflow_dispatch:
+
   push:
-    branches: [ main ]
+    branches: [main]
     paths:
-      - '*.tex'
-      - '*.cls'
-      - '*.sty'
+      - '**/*.tex'
+      - '**/*.cls'
+      - '**/*.sty'
+      - '.github/workflows/**'
+
   pull_request:
-    branches: [ main ]
+    branches: [main]
     paths:
-      - '*.tex'
-      - '*.cls'
-      - '*.sty'
+      - '**/*.tex'
+      - '**/*.cls'
+      - '**/*.sty'
+      - '.github/workflows/**'
 
 permissions:
   contents: write
