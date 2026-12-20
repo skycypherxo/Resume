@@ -1,79 +1,121 @@
-name: Compile LaTeX Resume
+name: Compile and Deploy LaTeX Resume
 
 on:
-  workflow_dispatch:
-
   push:
     branches: [main]
-    paths:
-      - '**/*.tex'
-      - '**/*.cls'
-      - '**/*.sty'
-      - '.github/workflows/**'
-
   pull_request:
     branches: [main]
-    paths:
-      - '**/*.tex'
-      - '**/*.cls'
-      - '**/*.sty'
-      - '.github/workflows/**'
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   compile-latex:
     runs-on: ubuntu-latest
 
+    outputs:
+      version: ${{ steps.latest.outputs.version }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Compile LaTeX
+      - name: Detect latest resume version
+        id: latest
+        run: |
+          latest=$(find . -maxdepth 1 -type f \
+            -regextype posix-extended \
+            -regex './v[0-9]+\.tex' \
+            -printf '%f\n' | sort -V | tail -n 1)
+
+          if [ -z "$latest" ]; then
+            echo "No versioned resume found"
+            exit 1
+          fi
+
+          version="${latest%.tex}"
+
+          echo "Latest resume: $latest"
+          echo "file=$latest" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Compile latest LaTeX resume
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: v7.tex
+          root_file: ${{ steps.latest.outputs.file }}
           args: -pdf -interaction=nonstopmode -halt-on-error
 
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v7
         with:
           name: resume-pdf
-          path: v7.pdf
+          path: ${{ steps.latest.outputs.version }}.pdf
           retention-days: 90
+          if-no-files-found: error
 
-      - name: Create Release
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+      - name: Prepare GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        run: |
+          VERSION="${{ steps.latest.outputs.version }}"
+          mkdir -p pages
+          cp "$VERSION.pdf" "pages/$VERSION.pdf"
+          cp "$VERSION.pdf" pages/resume.pdf
+
+          echo '<meta http-equiv="refresh" content="0; url=resume.pdf">' \
+            > pages/index.html
+
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./pages
+
+  deploy:
+    needs: compile-latex
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  release:
+    needs: compile-latex
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download compiled PDF
+        uses: actions/download-artifact@v5
+        with:
+          name: resume-pdf
+
+      - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: resume-${{ github.run_number }}
-          name: Resume PDF - Build ${{ github.run_number }}
-          body: |
-            Automatically generated PDF from LaTeX source
-
-            **Changes in this build:**
-            ${{ github.event.head_commit.message }}
-
-            **Commit:** ${{ github.sha }}
-          files: v7.pdf
-          draft: false
-          prerelease: false
+          name: Resume ${{ needs.compile-latex.outputs.version }} - Build ${{ github.run_number }}
+          files: "*.pdf"
           make_latest: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Prepare GitHub Pages
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-        run: |
-          mkdir -p pages
-          cp v7.pdf pages/v7.pdf
-
-      - name: Deploy PDF to GitHub Pages
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./pages
-          publish_branch: gh-pages
-          keep_files: false
+          body: |
+            Resume version: ${{ needs.compile-latex.outputs.version }}
+            Commit: ${{ github.sha }}
+            Changes: ${{ github.event.head_commit.message || 'Manual build' }}
