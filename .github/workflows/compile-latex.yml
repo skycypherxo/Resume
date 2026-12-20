@@ -23,19 +23,19 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Compile LaTeX
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: v6.tex
+          root_file: v7.tex
           args: -pdf -interaction=nonstopmode -halt-on-error
 
       - name: Upload PDF artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: resume-pdf
-          path: v6.pdf
+          path: v7.pdf
           retention-days: 90
 
       - name: Create Release
@@ -51,7 +51,7 @@ jobs:
             ${{ github.event.head_commit.message }}
 
             **Commit:** ${{ github.sha }}
-          files: v6.pdf
+          files: v7.pdf
           draft: false
           prerelease: false
           make_latest: true
@@ -62,7 +62,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name == 'push'
         run: |
           mkdir -p pages
-          cp v6.pdf pages/v6.pdf
+          cp v7.pdf pages/v7.pdf
 
       - name: Deploy PDF to GitHub Pages
         if: github.ref == 'refs/heads/main' && github.event_name == 'push'
