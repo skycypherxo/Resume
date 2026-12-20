@@ -118,4 +118,4 @@ jobs:
           body: |
             Resume version: ${{ needs.compile-latex.outputs.version }}
             Commit: ${{ github.sha }}
-            Changes: ${{ github.event.head_commit.message || 'Manual build' }}
+            Changes: ${{ github.event.head_commit.message || 'Manual build'}}
